@@ -1,0 +1,277 @@
+﻿* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BARRA DE NAVEGACIÓN */
+header {
+    align-items: center;
+    background: #4493b1;
+    display: flex;
+    min-height: 10%;
+    padding: 0 10px;
+    width: 100%;
+}
+
+header p {
+    font-weight: bold;
+    font-size: 1.25em;
+    margin-left: 10px;
+}
+
+nav {
+    margin-left: auto;
+}
+
+nav a {
+    margin-left: 10px;
+    color: white;
+    transition: color ease-in 0.2s;
+}
+
+nav a:hover {
+    color: #ff6a00;
+}
+
+nav a:visited {
+    color: white;
+}
+
+main h1 {
+    text-align: center;
+}
+
+.filtros {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* GRIDVIEW STYLES */
+.datagrid {
+    /*width: 80%;*/
+    max-width: 1400px;
+    border: none 1px transparent;
+    margin: 2rem auto;
+}
+
+.header, .pager {
+    background-color: #4e894c;
+}
+
+.header, .rows, .alter-rows {
+    border: none 1px transparent;
+}
+
+.header {
+    text-align: left;
+    color: white;
+    font-size: 16px;
+}
+
+.rows, .alter-rows {
+    color: #000;
+    font-size: 14px;
+}
+
+.alter-rows {
+    background-color: #f2f2f2;
+}
+
+.datagrid a /** FOR THE PAGING ICONS **/ {
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.datagrid a:hover /** FOR THE PAGING ICONS HOVER STYLES**/ {
+    color: orange;
+}
+
+.pager span /** FOR THE PAGING ICONS CURRENT PAGE INDICATOR **/ {
+    background: orange;
+    border-radius: 5px;
+    color: white;
+    padding: 5px;
+}
+
+.datagrid td, .datagrid th {
+    padding: 1rem;
+}
+
+.button {
+    background: #0094ff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    margin: 2rem 0;
+    padding: 1rem;
+    transition: background-color linear 0.2s;
+}
+
+.button:hover,
+.button:focus {
+    background: #ff6a00;
+}
+
+/* Home Usuarios */
+
+.articulos td:hover .articulo {
+    background-color: rgb(0 0 0 / 0.15);
+}
+
+.articulo {
+    min-height: 300px;
+    max-width: 225px;
+    background: #f2f2f2;
+    margin: 1rem;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 2px 2px 3px 1px rgba(0,0,0,0.4);
+    border: 1px solid #2f2f2f;
+}
+
+.imagen__articulo {
+    width: 100%;
+    max-width: 225px;
+    max-height: 150px;
+}
+
+.info__articulo {
+    min-height: 125px;
+    list-style: none;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.info__articulo li:last-child {
+    margin-top: auto;
+}
+
+.lvnombre {
+    font-size: 1.2em;
+    font-weight: 500;
+    text-decoration: none;
+    color: #000;
+}
+
+.lvprecio {
+    font-weight: 500;
+    font-size: 1.4em;
+}
+.lvprecio::before {
+    content: "$ ";
+}
+
+.lvvendedor {
+    font-size: 0.75em;
+    color: #000;
+    transition: color ease-in 0.2s;
+    text-decoration: none;
+}
+
+.lvvendedor:hover,
+.lvvendedor:focus {
+    color: purple;
+}
+.lvvendedor::before {
+    content: "por ";
+}
+
+.articulo .button {
+    width: 100% !important;
+    border-radius: 0;
+}
+
+/* Style */
+.container {
+    display: flex;
+    height: 100%;
+}
+
+.contenido-principal {
+    margin: auto;
+    padding: 0 2rem;
+}
+
+.barra-busqueda {
+    margin-top: 30px;
+    margin-left: 25px;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+    .barra-busqueda input {
+        height: 35px;
+    }
+
+#btnBuscar {
+    margin-left: 15px;
+    margin-right: 5px;
+}
+
+.gridView-container {
+    margin: 30px;
+    padding: 20px;
+    box-shadow: 5px 5px 4px lightgrey;
+}
+
+.menu-izquierda {
+    width: 300px;
+    background-color: #333;
+    color: #fff;
+    padding: 0.85rem;
+}
+
+    .menu-izquierda ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .menu-izquierda li {
+        margin: 1rem 0;
+    }
+
+    .menu-izquierda a {
+        text-decoration: none;
+        color: #fff;
+    }
+
+        .menu-izquierda a:hover {
+            background-color: #555;
+        }
+
+
+.botones input {
+    min-height: 3rem;
+    padding: 1rem;
+    background-color: #0094ff;
+    border: none;
+    color: white;
+    text-transform: uppercase;
+    border-radius: 0.5rem;
+    transition: background-color ease-in-out 0.2s;
+    cursor: pointer;
+}
+
+    .botones input:hover {
+        background-color: orange;
+    }
+
+.botones {
+    padding: 15px;
+    box-shadow: 2px 2px 3px 1px rgba(0,0,0,0.4);
+    border: 1px solid #2f2f2f;
+    border-radius: 4px;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/*
+#2b6777 #c8d8e4 #ffffff #f2f2f2 #52ab98
+*/
